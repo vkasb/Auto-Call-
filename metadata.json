@@ -1,0 +1,6 @@
+{
+  "name": "AutoVoice & Outreach Suite",
+  "description": "Native Android sequential voice call outreach, SMS campaign sender, guided WhatsApp runner, contact & group manager, and CSV campaign reporter powered by Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
